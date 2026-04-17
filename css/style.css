@@ -148,7 +148,7 @@ svg {
 body {
   font-family: var(--ff-primary);
   font-size: 1rem;
-  padding: 0 2rem;
+  padding: 2rem;
   color: var(--clr-body);
   background: var(--gradient-intro);
 }
@@ -220,5 +220,38 @@ h3 {
 .link--menu-toggle.active img{
   transform: rotate(180deg);
   transition: 250ms ease-in-out;
+}
+
+/* BUTTONS */
+.btn {
+  font-family: var(--ff-secondary);
+  cursor: pointer;
+  border: none;
+  outline: none;
+  padding: .625rem .875rem;
+  border-radius: 100vw;
+  font-weight: var(--fw-500);
+  transition: background-color 250ms, color 250ms;
+}
+
+.btn--primary {
+  background-color: var(--clr-neutral-100);
+  color: var(--clr-primary-500);
+}
+
+.btn--primary:is(:hover, :focus-visible) {
+  background-color: var(--clr-primary-500);
+  color: var(--clr-neutral-100);
+}
+
+.btn--inverted {
+  border: 1px solid var(--clr-neutral-100);
+  color: var(--clr-neutral-100);
+  background-color: var(--clr-primary-500);
+}
+
+.btn--inverted:is(:hover, :focus-visible) {
+  color: var(--clr-primary-500);
+  background-color: var(--clr-neutral-100);
 }
 
