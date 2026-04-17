@@ -44,6 +44,37 @@
   src: url('/assets/fonts/ubuntu-v21-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
 
+/* CUSTOM PROPERTIES */
+:root {
+  /* ### Primary */
+  --clr-red-500: hsl(356, 100%, 66%);
+  --clr-red-400: hsl(355, 100%, 74%);
+  --clr-lue-900: hsl(208, 49%, 24%);
+
+  /* ### Neutral */
+  --clr-white: hsl(0, 100%, 100%);
+  --clr-gray-600: hsl(207, 13%, 34%);
+  --clr-gray-900: hsl(240, 10%, 16%);
+
+  /* ### Gradient */
+  /* Background gradient - intro/CTA mobile nav: */
+  --clr-orange-300: hsl(13, 100%, 72%);
+  --clr-red-550: hsl(353, 100%, 62%);
+
+  /* Background gradient - body: */
+  --clr-purple-950: hsl(237, 17%, 21%);
+  --clr-purple-900: hsl(237, 23%, 31%);
+
+  --fw-300: 300;
+  --fw-400: 400;
+  --fw-500: 500;
+  --fw-600: 600;
+  --fw-700: 700;
+
+  --ff-primary: 'Overpass', sans-serif;
+  --ff-secondary: 'Ubuntu', sans-serif;
+}
+
 /* RESET STYLES */
 /* Box sizing rules */
 *,
@@ -114,6 +145,6 @@ svg {
 }
 
 body {
-  font-family: 'Ubuntu'
+  font-family: 'Ubuntu';
 }
 
