@@ -54,12 +54,14 @@
   --clr-secondary-900: hsl(208, 49%, 24%);
   --clr-secondary-900: hsl(237, 23%, 31%);
   --clr-secondary-950: hsl(237, 17%, 21%);
-
   
   /* ### Neutral */
   --clr-neutral-100: hsl(0, 100%, 100%);
   --clr-neutral-600: hsl(207, 13%, 34%);
   --clr-neutral-900: hsl(240, 10%, 16%);
+
+  --clr-headings: var(--clr-neutral-900);
+  --clr-body: var(--clr-secondary-900);
   
   --gradient-intro: linear-gradient(var(--clr-primary-300), var(--clr-primary-550));
   --gradient-showcase: linear-gradient(var(--clr-secondary-950), var(--clr-secondary-900));  
@@ -145,6 +147,34 @@ svg {
 
 body {
   font-family: var(--ff-primary);
-  background: lin;
+  font-size: 1rem;
+  text-align: center;
+  padding: 0 2rem;
+  color: var(--clr-body);
+}
+
+h1, h2, h3 {
+  color: var(--clr-headings);
+  font-weight: var(--fw-600);
+}
+
+h1 {
+  font-size: 2.25rem;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 1.75rem;
+  line-height: 1.125;
+}
+
+h3 {
+  font-size: 1.5rem;
+  line-height: 1.125;
+}
+
+.wrapper {
+  width: min(calc(100% - 2rem), 1100px);
+  margin: 0 auto;
 }
 
