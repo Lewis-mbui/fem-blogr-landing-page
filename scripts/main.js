@@ -1,4 +1,5 @@
 const dropdownToggles = Array.from(document.querySelectorAll('.link--menu-toggle'));
+const linksOverlay = document.querySelector('.overlay-header-links');
 
 
 function collapseAllDropdowns() {
@@ -30,3 +31,5 @@ dropdownToggles.forEach((toggle) => {
     }
   })
 });
+
+linksOverlay.addEventListener('click', collapseAllDropdowns);

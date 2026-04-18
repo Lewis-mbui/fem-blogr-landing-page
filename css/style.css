@@ -308,6 +308,18 @@ h3 {
   gap: 1.25rem;
 }
 
+.overlay-header-links {
+  display: none;
+}
+
+.header__nav:has(.dropdown-list.expanded) .overlay-header-links{
+  display: block;
+
+  position: absolute;
+  inset: 0;
+  /* background-color: dodgerblue; */
+}
+
 .header-nav__item{
   position: relative;
 }
