@@ -3,11 +3,9 @@ const linksOverlay = document.querySelector('.overlay-header-links');
 const navToggler = document.querySelector('.nav-toggler');
 const headerNav = document.querySelector('.header__nav');
 const headerOverlay = document.querySelector('.header-overlay');
-const viewportLock = document.querySelector('.viewport-lock');
 
 
 function toggleHeaderNav() {
-  viewportLock.classList.toggle('active');
   navToggler.classList.toggle('show-close');
   headerNav.classList.toggle('expanded');
   headerOverlay.classList.toggle('active');
