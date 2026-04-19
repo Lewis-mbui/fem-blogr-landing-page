@@ -730,8 +730,13 @@ font-size: clamp(0.8rem, -0.19999999999999973rem + 6.399999999999999vw, 1rem);
 }
 
 @media (min-width: 37.5em) {
+  .footer {
+    text-align: left;
+  }
+
   .footer__wrapper {
     grid-template-columns: repeat(4, 1fr);
+    justify-items: start;
   }
 }
 
