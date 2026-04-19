@@ -584,6 +584,10 @@ font-size: clamp(0.8rem, -0.19999999999999973rem + 6.399999999999999vw, 1rem);
   background-position: center top -100px, center;
 }
 
+.feature.showcase img {
+  margin: 0 auto;
+}
+
 .feature > :first-child {
   grid-column: 1 / -1;
 }
@@ -608,6 +612,16 @@ font-size: clamp(0.8rem, -0.19999999999999973rem + 6.399999999999999vw, 1rem);
 @media (min-width: 50em) {
   .features {
     text-align: left;
+  }
+
+  .feature.showcase {
+    padding-bottom: 0;
+    outline: 2px solid red;
+  }
+
+  .feature.showcase::before {
+    top: 3rem;
+    bottom: 3rem;
   }
 
   .features__title {
